@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4FAFB"/>
+  <ellipse cx="200" cy="326" rx="126" ry="15" fill="#CFE4E7" opacity="0.8"/>
+  <!-- Soft Plush Teddy Bear -->
+  <!-- Ears -->
+  <circle cx="144" cy="126" r="24" fill="#DFC3A7" stroke="#C5A382" stroke-width="3"/>
+  <circle cx="144" cy="126" r="12" fill="#F5DFDC"/>
+  <circle cx="256" cy="126" r="24" fill="#DFC3A7" stroke="#C5A382" stroke-width="3"/>
+  <circle cx="256" cy="126" r="12" fill="#F5DFDC"/>
+  <!-- Body -->
+  <ellipse cx="200" cy="256" rx="58" ry="62" fill="#DFC3A7" stroke="#C5A382" stroke-width="3"/>
+  <ellipse cx="200" cy="260" rx="34" ry="38" fill="#F6ECE1"/>
+  <!-- Arms -->
+  <ellipse cx="136" cy="236" rx="22" ry="32" transform="rotate(24 136 236)" fill="#DFC3A7" stroke="#C5A382" stroke-width="3"/>
+  <ellipse cx="264" cy="236" rx="22" ry="32" transform="rotate(-24 264 236)" fill="#DFC3A7" stroke="#C5A382" stroke-width="3"/>
+  <!-- Legs -->
+  <ellipse cx="156" cy="306" rx="26" ry="20" fill="#DFC3A7" stroke="#C5A382" stroke-width="3"/>
+  <ellipse cx="244" cy="306" rx="26" ry="20" fill="#DFC3A7" stroke="#C5A382" stroke-width="3"/>
+  <ellipse cx="156" cy="308" rx="14" ry="10" fill="#F5DFDC"/>
+  <ellipse cx="244" cy="308" rx="14" ry="10" fill="#F5DFDC"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="166" rx="64" ry="56" fill="#E6CCB2" stroke="#C5A382" stroke-width="3"/>
+  <ellipse cx="200" cy="182" rx="26" ry="19" fill="#F6ECE1"/>
+  <!-- Blush cheeks & face -->
+  <circle cx="164" cy="176" r="9" fill="#EFAFC5" opacity="0.7"/>
+  <circle cx="236" cy="176" r="9" fill="#EFAFC5" opacity="0.7"/>
+  <circle cx="176" cy="160" r="5" fill="#3A2F2A"/>
+  <circle cx="224" cy="160" r="5" fill="#3A2F2A"/>
+  <ellipse cx="200" cy="175" rx="7" ry="5" fill="#6F5141"/>
+  <path d="M192 186 Q200 194 208 186" stroke="#6F5141" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Teal satin bow -->
+  <path d="M200 222 L176 210 L176 234 Z" fill="#0E8D95"/>
+  <path d="M200 222 L224 210 L224 234 Z" fill="#0E8D95"/>
+  <circle cx="200" cy="222" r="7" fill="#5BC0C8"/>
+</svg>

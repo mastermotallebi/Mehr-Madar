@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4FAFB"/>
+  <ellipse cx="200" cy="332" rx="126" ry="15" fill="#CEE5E8" opacity="0.8"/>
+  <!-- Baby Grooming & Safety Care Kit Case -->
+  <rect x="76" y="106" width="248" height="214" rx="28" fill="#FFFFFF" stroke="#85CBD2" stroke-width="3.5"/>
+  <rect x="92" y="122" width="216" height="182" rx="20" fill="#EBF6F7"/>
+  <!-- Soft hairbrush -->
+  <rect x="116" y="148" width="54" height="82" rx="27" fill="#DFC3A7" stroke="#C5A382" stroke-width="2.5"/>
+  <rect x="134" y="218" width="18" height="58" rx="9" fill="#DFC3A7" stroke="#C5A382" stroke-width="2.5"/>
+  <rect x="128" y="160" width="30" height="52" rx="15" fill="#FAF4EE"/>
+  <!-- Nail clipper & rounded scissors -->
+  <rect x="196" y="146" width="34" height="72" rx="12" fill="#FFFFFF" stroke="#0E8D95" stroke-width="3"/>
+  <rect x="204" y="156" width="18" height="24" rx="6" fill="#5BC0C8"/>
+  <!-- Digital Thermometer -->
+  <rect x="252" y="142" width="32" height="134" rx="16" fill="#FFFFFF" stroke="#0E8D95" stroke-width="3"/>
+  <rect x="260" y="162" width="16" height="36" rx="4" fill="#CBEFF2"/>
+  <circle cx="268" cy="214" r="6" fill="#D96B90"/>
+  <path d="M262 276 L274 276 L271 292 L265 292 Z" fill="#C4D4D6"/>
+  <!-- Soft silicone finger brush -->
+  <rect x="196" y="236" width="34" height="44" rx="12" fill="#F9EBF0" stroke="#E094B0" stroke-width="2.5"/>
+  <line x1="204" y1="248" x2="222" y2="248" stroke="#E094B0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="204" y1="258" x2="222" y2="258" stroke="#E094B0" stroke-width="2" stroke-linecap="round"/>
+</svg>

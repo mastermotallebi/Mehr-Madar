@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4FAFB"/>
+  <ellipse cx="200" cy="332" rx="124" ry="16" fill="#CFE4E7" opacity="0.75"/>
+  <!-- Diaper / Layette Organizer Backpack Handle -->
+  <path d="M160 112 C160 72, 240 72, 240 112" stroke="#9C7A63" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M160 112 C160 72, 240 72, 240 112" stroke="#C5A48C" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Main Layette Bag Body -->
+  <rect x="92" y="108" width="216" height="214" rx="34" fill="#FFFFFF" stroke="#9ECFD5" stroke-width="3.5"/>
+  <!-- Top Flap Wave -->
+  <path d="M92 142 C92 120, 108 108, 126 108 L274 108 C292 108, 308 120, 308 142 L308 188 C262 204, 138 204, 92 188 Z" fill="#0E8D95"/>
+  <path d="M92 174 C146 190, 254 190, 308 174 L308 188 C262 204, 138 204, 92 188 Z" fill="#5BC0C8"/>
+  <!-- Front Insulated Pocket -->
+  <rect x="118" y="212" width="164" height="90" rx="22" fill="#E8F5F6" stroke="#9ECFD5" stroke-width="2.5"/>
+  <line x1="138" y1="234" x2="262" y2="234" stroke="#0E8D95" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <!-- Cute Emblem -->
+  <circle cx="200" cy="268" r="18" fill="#F9EBF0" stroke="#E5A8BE" stroke-width="2"/>
+  <path d="M192 266 C192 261, 198 260, 200 264 C202 260, 208 261, 208 266 C208 272, 200 278, 200 278 C200 278, 192 272, 192 266 Z" fill="#D96B90"/>
+  <!-- Side Stroller Clips -->
+  <rect x="76" y="160" width="18" height="44" rx="9" fill="#C5A48C"/>
+  <rect x="306" y="160" width="18" height="44" rx="9" fill="#C5A48C"/>
+  <!-- Peeked rolled muslin swaddle on top -->
+  <ellipse cx="264" cy="108" rx="24" ry="12" fill="#F9EBF0" stroke="#E5B7C8" stroke-width="2.5"/>
+  <circle cx="264" cy="108" r="5" fill="#E89AB4"/>
+</svg>

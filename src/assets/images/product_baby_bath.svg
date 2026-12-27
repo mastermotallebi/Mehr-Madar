@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4FAFB"/>
+  <ellipse cx="200" cy="316" rx="135" ry="18" fill="#CEE5E8" opacity="0.8"/>
+  <!-- Soap bubbles -->
+  <circle cx="112" cy="134" r="14" fill="#FFFFFF" stroke="#9BD3D9" stroke-width="2.5"/>
+  <circle cx="107" cy="129" r="3.5" fill="#DDF3F5"/>
+  <circle cx="144" cy="108" r="10" fill="#FFFFFF" stroke="#9BD3D9" stroke-width="2"/>
+  <circle cx="268" cy="118" r="16" fill="#FFFFFF" stroke="#E7BFD0" stroke-width="2.5"/>
+  <circle cx="262" cy="112" r="4" fill="#FAEBF0"/>
+  <circle cx="294" cy="146" r="9" fill="#FFFFFF" stroke="#9BD3D9" stroke-width="2"/>
+  <!-- Ergonomic Baby Bathtub -->
+  <path d="M74 196 C74 186, 84 180, 96 180 L304 180 C316 180, 326 186, 326 196 L310 282 C306 300, 290 310, 270 310 L130 310 C110 310, 94 300, 90 282 Z" fill="#FFFFFF" stroke="#85CBD2" stroke-width="3.5"/>
+  <!-- Rim -->
+  <rect x="64" y="174" width="272" height="22" rx="11" fill="#0E8D95"/>
+  <rect x="76" y="178" width="248" height="6" rx="3" fill="#5BC0C8" opacity="0.7"/>
+  <!-- Drain & water level inside -->
+  <path d="M98 206 C132 198, 166 212, 200 206 C234 200, 268 212, 302 206 L296 250 L104 250 Z" fill="#CBEFF2" opacity="0.65"/>
+  <!-- Bath Thermometer -->
+  <rect x="190" y="218" width="20" height="58" rx="10" fill="#F9EBF0" stroke="#E094B0" stroke-width="2.5"/>
+  <circle cx="200" cy="264" r="6" fill="#D96B90"/>
+  <rect x="197.5" y="232" width="5" height="28" rx="2.5" fill="#D96B90"/>
+  <!-- Folded soft towel -->
+  <rect x="116" y="280" width="90" height="16" rx="8" fill="#5BC0C8" opacity="0.35"/>
+  <!-- Floating rubber ducky -->
+  <g transform="translate(226, 132)">
+    <ellipse cx="26" cy="34" rx="22" ry="14" fill="#F8D87B" stroke="#E2B94D" stroke-width="2"/>
+    <circle cx="38" cy="18" r="13" fill="#F8D87B" stroke="#E2B94D" stroke-width="2"/>
+    <path d="M49 18 L58 21 L49 24 Z" fill="#E89A6A"/>
+    <circle cx="42" cy="15" r="2.2" fill="#2A4448"/>
+  </g>
+</svg>

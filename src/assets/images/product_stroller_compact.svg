@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4FAFB"/>
+  <ellipse cx="200" cy="340" rx="115" ry="14" fill="#CEE5E8" opacity="0.8"/>
+  <!-- Compact Travel Stroller Frame -->
+  <path d="M276 96 L240 202 L146 218 L128 310" stroke="#364C50" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M240 202 L262 310" stroke="#364C50" stroke-width="9" stroke-linecap="round"/>
+  <path d="M138 258 L252 258" stroke="#6B8388" stroke-width="7" stroke-linecap="round"/>
+  <!-- Handlebar -->
+  <path d="M268 92 L292 84" stroke="#B58E72" stroke-width="12" stroke-linecap="round"/>
+  <!-- Under-seat basket -->
+  <path d="M142 260 L252 260 L242 292 L154 292 Z" fill="#D5EAEB" stroke="#7EB8BE" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Seat & Canopy -->
+  <path d="M132 162 C132 108, 210 96, 240 138 L228 164 Z" fill="#0E8D95"/>
+  <path d="M150 162 C156 124, 206 116, 232 142" stroke="#5BC0C8" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M144 166 L232 166 L220 220 L144 220 Z" fill="#FAF4EE" stroke="#CBB9A6" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Harness strap -->
+  <line x1="184" y1="168" x2="184" y2="212" stroke="#0E8D95" stroke-width="6" stroke-linecap="round"/>
+  <rect x="176" y="198" width="16" height="14" rx="4" fill="#D96B90"/>
+  <!-- Bumper bar -->
+  <path d="M126 196 L160 196" stroke="#B58E72" stroke-width="8" stroke-linecap="round"/>
+  <!-- Wheels -->
+  <circle cx="128" cy="316" r="24" fill="#2A3E42"/>
+  <circle cx="128" cy="316" r="11" fill="#E8F5F6"/>
+  <circle cx="262" cy="316" r="24" fill="#2A3E42"/>
+  <circle cx="262" cy="316" r="11" fill="#E8F5F6"/>
+</svg>

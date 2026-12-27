@@ -1,0 +1,8 @@
+{
+  "name": "فروشگاه سیسمونی مهر مادر",
+  "description": "پیش‌نمایش فروشگاه اینترنتی فروشگاه سیسمونی مهر مادر— عرضه و فروش انواع لوازم سیسمونی نوزاد",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
